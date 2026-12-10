@@ -18,7 +18,7 @@ double hitungBobotSapi(double lingkarDada, double panjangBadan, double tinggiGum
 }
 
 double hitungEstimasiPakan(double bobotSapi) {
-  return bobotSapi * 0.03;
+  return bobotSapi * 0.025;
 }
 
 // Kadar bahan kering (BK) konsentrat: asumsi, ubah jika punya data pasti.
